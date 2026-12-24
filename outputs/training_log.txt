@@ -1,0 +1,108 @@
+CTC alignment feasibility verified for all 10 samples.
+Epoch 001/400 | CTC Loss: 10.033973 | CER: 0.9642 | Exact Matches: 0/10 | Elapsed: 1.27s
+Epoch 010/400 | CTC Loss: 2.888903 | CER: 1.0000 | Exact Matches: 0/10 | Elapsed: 1.67s
+Epoch 020/400 | CTC Loss: 2.811802 | CER: 1.0000 | Exact Matches: 0/10 | Elapsed: 2.04s
+Epoch 030/400 | CTC Loss: 2.737692 | CER: 1.0000 | Exact Matches: 0/10 | Elapsed: 2.47s
+Epoch 040/400 | CTC Loss: 2.654753 | CER: 0.9795 | Exact Matches: 0/10 | Elapsed: 2.98s
+Epoch 050/400 | CTC Loss: 2.571908 | CER: 0.9795 | Exact Matches: 0/10 | Elapsed: 3.46s
+Epoch 060/400 | CTC Loss: 2.461567 | CER: 0.9795 | Exact Matches: 0/10 | Elapsed: 3.95s
+Epoch 070/400 | CTC Loss: 2.321481 | CER: 0.9770 | Exact Matches: 0/10 | Elapsed: 4.46s
+Epoch 080/400 | CTC Loss: 2.113842 | CER: 0.9642 | Exact Matches: 0/10 | Elapsed: 5.01s
+Epoch 090/400 | CTC Loss: 1.876383 | CER: 0.9233 | Exact Matches: 0/10 | Elapsed: 5.46s
+Epoch 100/400 | CTC Loss: 1.592815 | CER: 0.8056 | Exact Matches: 0/10 | Elapsed: 5.86s
+Epoch 110/400 | CTC Loss: 1.325542 | CER: 0.6880 | Exact Matches: 0/10 | Elapsed: 6.22s
+Epoch 120/400 | CTC Loss: 1.028610 | CER: 0.5703 | Exact Matches: 0/10 | Elapsed: 6.59s
+Epoch 130/400 | CTC Loss: 0.827675 | CER: 0.4859 | Exact Matches: 0/10 | Elapsed: 6.98s
+Epoch 140/400 | CTC Loss: 0.662546 | CER: 0.3862 | Exact Matches: 0/10 | Elapsed: 7.39s
+Epoch 150/400 | CTC Loss: 0.506189 | CER: 0.3069 | Exact Matches: 0/10 | Elapsed: 7.82s
+Epoch 160/400 | CTC Loss: 0.417232 | CER: 0.2532 | Exact Matches: 0/10 | Elapsed: 8.21s
+Epoch 170/400 | CTC Loss: 0.305944 | CER: 0.1714 | Exact Matches: 0/10 | Elapsed: 8.62s
+Epoch 180/400 | CTC Loss: 0.223458 | CER: 0.1151 | Exact Matches: 0/10 | Elapsed: 9.02s
+Epoch 190/400 | CTC Loss: 0.174661 | CER: 0.0844 | Exact Matches: 0/10 | Elapsed: 9.40s
+Epoch 200/400 | CTC Loss: 0.131568 | CER: 0.0512 | Exact Matches: 0/10 | Elapsed: 9.78s
+Epoch 210/400 | CTC Loss: 0.100108 | CER: 0.0435 | Exact Matches: 0/10 | Elapsed: 10.20s
+Epoch 220/400 | CTC Loss: 0.091666 | CER: 0.0332 | Exact Matches: 1/10 | Elapsed: 10.58s
+Epoch 230/400 | CTC Loss: 0.058782 | CER: 0.0153 | Exact Matches: 5/10 | Elapsed: 10.99s
+Epoch 240/400 | CTC Loss: 0.042566 | CER: 0.0102 | Exact Matches: 7/10 | Elapsed: 11.36s
+Epoch 250/400 | CTC Loss: 0.032679 | CER: 0.0077 | Exact Matches: 7/10 | Elapsed: 11.75s
+Epoch 260/400 | CTC Loss: 0.026994 | CER: 0.0051 | Exact Matches: 8/10 | Elapsed: 12.15s
+Epoch 270/400 | CTC Loss: 0.021745 | CER: 0.0051 | Exact Matches: 8/10 | Elapsed: 12.57s
+Epoch 280/400 | CTC Loss: 0.305138 | CER: 0.0997 | Exact Matches: 0/10 | Elapsed: 12.93s
+Epoch 290/400 | CTC Loss: 0.357664 | CER: 0.1228 | Exact Matches: 0/10 | Elapsed: 13.30s
+Epoch 300/400 | CTC Loss: 0.132939 | CER: 0.0384 | Exact Matches: 3/10 | Elapsed: 13.63s
+Epoch 310/400 | CTC Loss: 0.060458 | CER: 0.0128 | Exact Matches: 6/10 | Elapsed: 14.13s
+Epoch 320/400 | CTC Loss: 0.039033 | CER: 0.0077 | Exact Matches: 7/10 | Elapsed: 14.63s
+Epoch 330/400 | CTC Loss: 0.030260 | CER: 0.0026 | Exact Matches: 9/10 | Elapsed: 15.12s
+Epoch 340/400 | CTC Loss: 0.025070 | CER: 0.0026 | Exact Matches: 9/10 | Elapsed: 15.75s
+Epoch 350/400 | CTC Loss: 0.021588 | CER: 0.0026 | Exact Matches: 9/10 | Elapsed: 16.31s
+Epoch 360/400 | CTC Loss: 0.019060 | CER: 0.0026 | Exact Matches: 9/10 | Elapsed: 16.88s
+Epoch 370/400 | CTC Loss: 0.016978 | CER: 0.0026 | Exact Matches: 9/10 | Elapsed: 17.49s
+Epoch 380/400 | CTC Loss: 0.015163 | CER: 0.0000 | Exact Matches: 10/10 | Elapsed: 18.06s
+Epoch 390/400 | CTC Loss: 0.013425 | CER: 0.0000 | Exact Matches: 10/10 | Elapsed: 18.57s
+Epoch 400/400 | CTC Loss: 0.011998 | CER: 0.0000 | Exact Matches: 10/10 | Elapsed: 18.96s
+
+Sample ID: 2277-149897-0008
+Ground Truth: any answer i guess not
+Predicted Text: any answer i guess not
+CER: 0.0000
+Exact Match: True
+------------------------------------------------------------
+Sample ID: 2277-149896-0033
+Ground Truth: then he rang the bell no answer
+Predicted Text: then he rang the bell no answer
+CER: 0.0000
+Exact Match: True
+------------------------------------------------------------
+Sample ID: 2277-149896-0004
+Ground Truth: how would the papers talk about it
+Predicted Text: how would the papers talk about it
+CER: 0.0000
+Exact Match: True
+------------------------------------------------------------
+Sample ID: 2277-149897-0035
+Ground Truth: very truly yours et cetera compromise
+Predicted Text: very truly yours et cetera compromise
+CER: 0.0000
+Exact Match: True
+------------------------------------------------------------
+Sample ID: 2277-149897-0030
+Ground Truth: he did not go within a block of the house
+Predicted Text: he did not go within a block of the house
+CER: 0.0000
+Exact Match: True
+------------------------------------------------------------
+Sample ID: 2277-149896-0003
+Ground Truth: he also thought of his managerial position
+Predicted Text: he also thought of his managerial position
+CER: 0.0000
+Exact Match: True
+------------------------------------------------------------
+Sample ID: 2277-149896-0029
+Ground Truth: he would have some arrangement of this thing
+Predicted Text: he would have some arrangement of this thing
+CER: 0.0000
+Exact Match: True
+------------------------------------------------------------
+Sample ID: 2277-149896-0012
+Ground Truth: she had not been able to get away this morning
+Predicted Text: she had not been able to get away this morning
+CER: 0.0000
+Exact Match: True
+------------------------------------------------------------
+Sample ID: 2277-149896-0034
+Ground Truth: he rang again this time harder still no answer
+Predicted Text: he rang again this time harder still no answer
+CER: 0.0000
+Exact Match: True
+------------------------------------------------------------
+Sample ID: 2277-149896-0022
+Ground Truth: later however his old discretion asserted itself
+Predicted Text: later however his old discretion asserted itself
+CER: 0.0000
+Exact Match: True
+------------------------------------------------------------
+Evaluation Summary (Overfit Test — Not a Generalization Benchmark):
+Final CTC Loss: 0.011880
+Overall CER: 0.0000
+Overall WER: 0.0000
+Exact Matches: 10 / 10

@@ -1,0 +1,65 @@
+Sample ID: 2277-149897-0008
+Ground Truth: any answer i guess not
+Predicted Text: any answer i guess not
+CER: 0.0000
+Exact Match: True
+------------------------------------------------------------
+Sample ID: 2277-149896-0033
+Ground Truth: then he rang the bell no answer
+Predicted Text: then he rang the bell no answer
+CER: 0.0000
+Exact Match: True
+------------------------------------------------------------
+Sample ID: 2277-149896-0004
+Ground Truth: how would the papers talk about it
+Predicted Text: how would the papers talk about it
+CER: 0.0000
+Exact Match: True
+------------------------------------------------------------
+Sample ID: 2277-149897-0035
+Ground Truth: very truly yours et cetera compromise
+Predicted Text: very truly yours et cetera compromise
+CER: 0.0000
+Exact Match: True
+------------------------------------------------------------
+Sample ID: 2277-149897-0030
+Ground Truth: he did not go within a block of the house
+Predicted Text: he did not go within a block of the house
+CER: 0.0000
+Exact Match: True
+------------------------------------------------------------
+Sample ID: 2277-149896-0003
+Ground Truth: he also thought of his managerial position
+Predicted Text: he also thought of his managerial position
+CER: 0.0000
+Exact Match: True
+------------------------------------------------------------
+Sample ID: 2277-149896-0029
+Ground Truth: he would have some arrangement of this thing
+Predicted Text: he would have some arrangement of this thing
+CER: 0.0000
+Exact Match: True
+------------------------------------------------------------
+Sample ID: 2277-149896-0012
+Ground Truth: she had not been able to get away this morning
+Predicted Text: she had not been able to get away this morning
+CER: 0.0000
+Exact Match: True
+------------------------------------------------------------
+Sample ID: 2277-149896-0034
+Ground Truth: he rang again this time harder still no answer
+Predicted Text: he rang again this time harder still no answer
+CER: 0.0000
+Exact Match: True
+------------------------------------------------------------
+Sample ID: 2277-149896-0022
+Ground Truth: later however his old discretion asserted itself
+Predicted Text: later however his old discretion asserted itself
+CER: 0.0000
+Exact Match: True
+------------------------------------------------------------
+Evaluation Summary (Overfit Test — Not a Generalization Benchmark):
+Final CTC Loss: 0.011880
+Overall CER: 0.0000
+Overall WER: 0.0000
+Exact Matches: 10 / 10

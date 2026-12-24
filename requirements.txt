@@ -1,0 +1,11 @@
+torch>=2.5.0
+torchaudio>=2.5.0
+soundfile>=0.12.1
+numpy>=1.26.0
+pandas>=2.2.0
+matplotlib>=3.9.0
+requests>=2.31.0
+pytest>=8.0.0
+jupyter>=1.0.0
+nbconvert>=7.16.0
+ipykernel>=6.29.0
